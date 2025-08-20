@@ -1,5 +1,5 @@
 .data__section {
-  width: 100%; /* full width on all screens */
+  width: 100%; 
   max-width: 981px;
   background-color: #f3e3d8;
   margin: 0 auto;
