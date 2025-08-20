@@ -1,0 +1,101 @@
+.evaluation__section {
+  padding: 32px;
+  background-color: white;
+  margin: 40px auto 0 auto;
+  max-width: 1200px;
+  box-sizing: border-box;
+}
+.main__container {
+  padding: 32px 32px 32px 32px;
+}
+
+.eval__cards {
+  display: flex;
+  flex-wrap: wrap;
+  /* gap: 20px; */
+}
+.main__heading__evaluation {
+  font-size: 45px;
+  font-weight: 500;
+  line-height: 56.25px;
+  text-wrap: wrap;
+  padding-bottom: 30px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.card__1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 196px;
+  flex: 1 1 200px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.card__no {
+  color: rgb(80, 76, 73);
+  font-size: 59.4px;
+  font-weight: 500;
+  line-height: 59.4px;
+  padding-bottom: 20px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.card__title {
+  color: rgb(80, 76, 73);
+  font-size: 22.5px;
+  font-weight: 800;
+  line-height: 28.125px;
+  text-align: center;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.card__text {
+  color: rgb(80, 76, 73);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28.8px;
+  text-align: center;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.info__section1 {
+  display: flex;
+  padding-top: 60px;
+  gap: 30px;
+}
+.text__box {
+  color: rgb(80, 76, 73);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  height: 126px;
+  margin-top: 40px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.line {
+  width: 2px;
+  height: 126px;
+  background-color: black;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,103 @@
+.data__section {
+  width: 100%; /* full width on all screens */
+  max-width: 981px;
+  background-color: #f3e3d8;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+.inner__div {
+  padding: 49.5px 63px;
+}
+.main__data__heading {
+  color: rgb(32, 27, 24);
+  font-size: 45px;
+  font-weight: 500;
+  line-height: 56.25px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.text__data {
+  color: rgb(80, 76, 73);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  padding-top: 25px;
+  padding-bottom: 30px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.eg {
+  color: rgb(80, 76, 73);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  padding-bottom: 30px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.json__data {
+  background-color: #e6d6cb;
+  padding: 13.5px 18px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  color: rgb(80, 76, 73);
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.bonus__section {
+  display: flex;
+  padding-top: 30px;
+  gap: 60px;
+}
+.bonus__heading {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 45px;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.side__content__bonus {
+  width: 50%;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+.bonus__img {
+  width: 50%;
+  animation: slideUp 0.6s ease-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+.bonus__img img {
+  width: 100%;
+}
+ul.bonus__items {
+  padding: 0px;
+  padding-left: 26px;
+}
+.bonus__items li {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  color: rgb(80, 76, 73);
+  padding-bottom: 15px;
+  text-align: left;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
